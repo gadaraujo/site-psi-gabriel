@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Araújo — Psicologia Clínica</title>
+    <meta name="description" content="Psicologia clínica com foco em performance sexual masculina. Protocolos práticos para ansiedade, controle ejaculatório e segurança emocional.">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Fontes Poppins (Heading) e Inter (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN para ícones -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body id="top">
+    <!-- Header e Navegação Principal -->
+    <header id="nav" class="header">
+        <div class="container nav-content">
+            <a href="#top" class="logo">Gabriel Araújo<span class="accent">.</span></a>
+            
+            <!-- Menu Desktop -->
+            <nav class="nav-links">
+                <a href="#identificacao" class="nav-link">Sintomas</a>
+                <a href="#protocolo" class="nav-link">Protocolo</a>
+                <a href="#about" class="nav-link">Sobre</a>
+                <a href="#faqs" class="nav-link">Dúvidas</a>
+            </nav>
+            
+            <!-- Botão de Ação Principal (Desktop) -->
+            <a href="#form" class="cta-button primary">Agendar</a>
+
+            <!-- Botão Hamburguer Mobile -->
+            <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu de navegação">
+                <i data-lucide="menu" id="menu-icon-open"></i>
+                <i data-lucide="x" id="menu-icon-close" class="hidden"></i>
+            </button>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <nav id="mobile-menu" class="mobile-menu hidden">
+            <a href="#identificacao" class="mobile-link">Sintomas</a>
+            <a href="#protocolo" class="mobile-link">Protocolo</a>
+            <a href="#about" class="mobile-link">Sobre</a>
+            <a href="#faqs" class="mobile-link">Dúvidas</a>
+            <a href="#form" class="cta-button primary mobile-cta">Agendar Diagnóstico Inicial</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SEÇÃO HERO -->
+        <section id="hero" class="section hero-section">
+            <div class="container hero-grid">
+                <!-- Conteúdo de Texto -->
+                <div class="hero-text">
+                    <div class="tag-line">
+                        <span class="dot pulse"></span>
+                        PSICOLOGIA CLÍNICA INTEGRATIVA
+                    </div>
+                    <h1 class="heading-h1">Retome o controle e a consistência da sua vida íntima.</h1>
+                    <p class="subtitle muted-text">Psicologia clínica com foco em performance sexual masculina. Protocolos práticos para ansiedade, controle ejaculatório e segurança emocional — sem misticismo, baseado em evidências.</p>
+                    
+                    <div class="hero-actions">
+                        <a href="#form" class="cta-button primary large">
+                            Agendar Diagnóstico Inicial
+                            <i data-lucide="arrow-right" class="icon"></i>
+                        </a>
+                        <a href="#protocolo" class="cta-button secondary large">
+                            Conhecer o protocolo
+                        </a>
+                    </div>
+                    
+                    <div class="hero-meta">
+                        <div class="meta-item">
+                            <i data-lucide="lock" class="icon-accent"></i>
+                            <span>Sigilo Absoluto</span>
+                        </div>
+                        <div class="meta-item">
+                            <i data-lucide="brain" class="icon-accent"></i>
+                            <span>Abordagem Científica</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagem Circular -->
+                <div class="hero-image-container">
+                    <div id="hero-image" class="circle-frame">
+                        <!-- Imagem será carregada via JS e estilizada com CSS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO DE IDENTIFICAÇÃO (Sintomas) -->
+        <section id="identificacao" class="section dark-bg">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="heading-h2">O descompasso entre seu <span class="accent">sucesso profissional</span> e sua vida íntima.</h2>
+                    <p class="subtitle muted-text">Homens de alta performance vivenciam uma dissonância entre eficácia no trabalho e colapso na intimidade. Esse padrão não é moralidade falha. É uma configuração de respostas emocionais, cognitivas e corporais que pode ser redesenhada.</p>
+                </div>
+
+                <div id="identificacao-grid" class="grid-3">
+                    <!-- Cards serão injetados via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO PROTOCOLO -->
+        <section id="protocolo" class="section surface-bg border-y">
+            <div class="container">
+                <div class="section-header center">
+                    <h2 class="heading-h2">Um protocolo estruturado — <span class="accent">não apenas conversa solta.</span></h2>
+                    <p class="subtitle muted-text">Identificação dos circuitos cognitivos, emocionais e relacionais que mantêm a hipervigilância e sabotam a resposta sexual.</p>
+                </div>
+
+                <div id="protocolo-grid" class="protocol-grid">
+                    <!-- Colunas serão injetadas via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO SOBRE (ABOUT) -->
+        <section id="about" class="section dark-bg">
+            <div class="container">
+                <div class="card about-card">
+                    <!-- Imagem de Perfil -->
+                    <div id="about-image" class="circle-frame profile-frame">
+                        <!-- Imagem será carregada via JS e estilizada com CSS -->
+                    </div>
+                    
+                    <!-- Descrição -->
+                    <div class="about-text">
+                        <div class="tag-line bg-dark border-accent-30">CRP XX/XXXX</div>
+                        <h2 class="heading-h3">Gabriel Araújo</h2>
+                        <h3 class="role-title">Psicólogo Clínico</h3>
+                        <p class="role-description muted-text">Saúde Sexual Masculina</p>
+
+                        <p class="body-text muted-text mb-4">Psicólogo clínico com foco em saúde sexual masculina; experiência corporativa; TCC + orientação psicodinâmica.</p>
+                        
+                        <div id="about-tags" class="tag-group">
+                            <!-- Tags serão injetadas via JavaScript -->
+                            <span class="tag">TCC e Psicodinâmica</span>
+                            <span class="tag">Saúde Masculina</span>
+                            <span class="tag">Atendimento Online</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO FAQ -->
+        <section id="faqs" class="section dark-bg">
+            <div class="container max-w-lg">
+                <h2 class="heading-h2 center">Perguntas Frequentes</h2>
+                <div id="faq-accordion" class="accordion-container">
+                    <!-- FAQs serão injetadas via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO FORMULÁRIO -->
+        <section id="form" class="section surface-bg border-t">
+            <div class="container form-grid">
+                <!-- Conteúdo Lateral -->
+                <div class="form-info">
+                    <h2 class="heading-h2">Agende sua Avaliação Inicial</h2>
+                    <p class="subtitle muted-text">Dê o primeiro passo para retomar sua consistência. Preencha o formulário para verificar disponibilidade de agenda. O contato é feito diretamente por mim ou minha assistência pessoal via WhatsApp.</p>
+                    
+                    <div class="contact-meta">
+                        <div class="meta-item">
+                            <div class="icon-box"><i data-lucide="map-pin" class="icon-accent"></i></div>
+                            <div>
+                                <p class="text-white font-medium">Atendimento Online</p>
+                                <p class="text-sm muted-text">Todo o Brasil e Exterior</p>
+                            </div>
+                        </div>
+                        <div class="meta-item">
+                            <div class="icon-box"><i data-lucide="calendar" class="icon-accent"></i></div>
+                            <div>
+                                <p class="text-white font-medium">Horários Flexíveis</p>
+                                <p class="text-sm muted-text">Manhã, Tarde e Noite</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário -->
+                <div class="form-container">
+                    <form id="contact-form" action="https://formspree.io/f/meoyvdod" method="POST">
+                        <div id="form-fields" class="form-fields">
+                            <!-- Campos serão injetados e estilizados via JavaScript -->
+                            <!-- Exemplo do campo 'Nome' -->
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="Nome" required placeholder="Seu nome" class="input-field">
+                            
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="Email" required placeholder="exemplo@email.com" class="input-field">
+                            
+                            <label for="whatsapp">WhatsApp</label>
+                            <input type="tel" id="whatsapp" name="WhatsApp" required placeholder="(XX) XXXXX-XXXX" class="input-field">
+                            
+                            <!-- Select Motivo da Busca (Hardcoded para demonstração estática) -->
+                            <label for="motive">Motivo principal da busca</label>
+                            <select id="motive" name="Motivo da busca" class="input-field">
+                                <option>Dificuldade de Ereção</option>
+                                <option>Ejaculação Precoce</option>
+                                <option>Ansiedade de Performance</option>
+                                <option>Vício em Pornografia</option>
+                                <option>Baixa Libido</option>
+                                <option>Outros</option>
+                            </select>
+
+                            <label for="duration">Há quanto tempo?</label>
+                            <input type="text" id="duration" name="Há quanto tempo?" placeholder="Ex: 6 meses" class="input-field">
+
+                            <label for="therapy">Já fez terapia?</label>
+                            <select id="therapy" name="Já fez terapia?" class="input-field">
+                                <option>Não</option>
+                                <option>Sim, anteriormente</option>
+                                <option>Sim, atualmente</option>
+                            </select>
+
+                            <label for="availability">Disponibilidade de horário</label>
+                            <input type="text" id="availability" name="Disponibilidade" placeholder="Ex: Preferência por finais de tarde" class="input-field">
+
+                        </div>
+                        
+                        <button type="submit" id="submit-button" class="cta-button primary large w-full mt-4">
+                            Enviar e Agendar
+                            <i data-lucide="send" class="icon"></i>
+                        </button>
+                        <p class="text-xs muted-text text-center mt-2">
+                            Seus dados estão protegidos e são estritamente confidenciais.
+                        </p>
+
+                        <!-- Mensagens de Feedback (Controladas por JS) -->
+                        <div id="form-feedback" class="form-feedback hidden"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Links de Contato Rápido -->
+    <section id="contact-links" class="contact-links-section">
+        <div class="container flex-center gap-6">
+            <a id="whatsapp-link-contact" href="#" target="_blank" rel="noopener noreferrer" class="cta-button primary">
+                <i data-lucide="message-square-text" class="icon"></i>
+                WhatsApp
+            </a>
+            <a id="instagram-link-contact" href="#" target="_blank" rel="noopener noreferrer" class="cta-button secondary">
+                <i data-lucide="instagram" class="icon"></i>
+                Instagram
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer dark-bg border-t">
+        <div class="container footer-content">
+            <div>
+                <div class="logo-footer">Gabriel Araújo<span class="accent">.</span></div>
+                <p class="muted-text text-sm">Psicologia Clínica & Performance Masculina</p>
+            </div>
+            
+            <div class="footer-meta-links">
+                <span class="muted-text text-sm">© 2024 Gabriel Araújo. Todos os direitos reservados.</span>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Política de Privacidade</a>
+                    <a href="#" class="footer-link">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante de WhatsApp -->
+    <a id="floating-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Fale conosco via WhatsApp">
+        <i data-lucide="message-square-text" class="icon" style="color: white;"></i>
+    </a>
+    
+    <!-- JavaScript Principal -->
+    <script src="script.js"></script>
+    <!-- Ativação dos ícones Lucide -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
